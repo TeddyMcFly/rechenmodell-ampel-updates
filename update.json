@@ -1,9 +1,9 @@
 {
-  "version": "3.19",
-  "installerUrl": "https://github.com/TeddyMcFly/rechenmodell-ampel-updates/releases/download/v3.19/RechenmodellAmpel-Setup-3.19.exe",
-  "sha256": "490ec53aa1f3a1cfe760f2adc41e494f7e42d141ae4f0dbb7a1c76717d01e2b6",
-  "releaseNotes": "PromptChecker 3.19: Der Reset-Tag erscheint im Tageskontingent-Tacho und wird bis zur tatsächlichen Reset-Uhrzeit zeitanteilig berücksichtigt. Tagesstart und heutiger Verbrauch bleiben erhalten. Beim Beenden verhindert eine Wartegrenze, dass eine blockierte Windows-Fokusabmeldung das Programm und den nächsten Start aufhält.",
+  "version": "3.20",
+  "installerUrl": "https://github.com/TeddyMcFly/rechenmodell-ampel-updates/releases/download/v3.20/RechenmodellAmpel-Setup-3.20.exe",
+  "sha256": "bebb94395c46366156921b32d45b3e95550e0cfb6319cf011c9ce816fcd03cbd",
+  "releaseNotes": "PromptChecker 3.20: Das schwebende Empfehlungsfeld erscheint nur beim bestätigten Codex-Fenster und verschwindet beim Wechsel in andere Programme. Die Empfehlung für Chrome bleibt im PromptChecker sichtbar.",
   "mandatory": false,
-  "publishedAtUtc": "2026-11-03T13:49:42.1500504+00:00",
+  "publishedAtUtc": "2026-12-09T10:35:48.4004489+00:00",
   "publisherThumbprint": ""
 }
