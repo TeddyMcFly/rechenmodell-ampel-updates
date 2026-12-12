@@ -1,9 +1,9 @@
 {
-  "version": "3.20",
-  "installerUrl": "https://github.com/TeddyMcFly/rechenmodell-ampel-updates/releases/download/v3.20/RechenmodellAmpel-Setup-3.20.exe",
-  "sha256": "bebb94395c46366156921b32d45b3e95550e0cfb6319cf011c9ce816fcd03cbd",
-  "releaseNotes": "PromptChecker 3.20: Das schwebende Empfehlungsfeld erscheint nur beim bestätigten Codex-Fenster und verschwindet beim Wechsel in andere Programme. Die Empfehlung für Chrome bleibt im PromptChecker sichtbar.",
+  "version": "3.21",
+  "installerUrl": "https://github.com/TeddyMcFly/rechenmodell-ampel-updates/releases/download/v3.21/RechenmodellAmpel-Setup-3.21.exe",
+  "sha256": "5062ad261963b1293a411811a1aa1531cf449ecdb31e4ba1a3cd12ed948812e1",
+  "releaseNotes": "Der Schiebeschalter „Schwebendes Popup“ im Speicherkasten blendet den Modellhinweis neben dem Codex-Promptfeld ein oder aus und speichert die Einstellung sofort. Prompterkennung, Einordnung und Empfehlung im Hauptfenster bleiben verfügbar.",
   "mandatory": false,
-  "publishedAtUtc": "2026-12-09T10:35:48.4004489+00:00",
+  "publishedAtUtc": "2026-12-12T08:14:53.7897930+00:00",
   "publisherThumbprint": ""
 }
