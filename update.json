@@ -1,9 +1,9 @@
 {
-  "version": "3.21",
-  "installerUrl": "https://github.com/TeddyMcFly/rechenmodell-ampel-updates/releases/download/v3.21/RechenmodellAmpel-Setup-3.21.exe",
-  "sha256": "5062ad261963b1293a411811a1aa1531cf449ecdb31e4ba1a3cd12ed948812e1",
-  "releaseNotes": "Der Schiebeschalter „Schwebendes Popup“ im Speicherkasten blendet den Modellhinweis neben dem Codex-Promptfeld ein oder aus und speichert die Einstellung sofort. Prompterkennung, Einordnung und Empfehlung im Hauptfenster bleiben verfügbar.",
+  "version": "3.22",
+  "installerUrl": "https://github.com/TeddyMcFly/rechenmodell-ampel-updates/releases/download/v3.22/RechenmodellAmpel-Setup-3.22.exe",
+  "sha256": "ea751c663714e16725351e4091c9d4c8296e76cabffc68b4ea8df2aae34ac68e",
+  "releaseNotes": "Behebt einen Absturz bei der Analyse von Änderungsaufträgen mit Abkürzungen. „Passe z. B. die Datei an.“ wird wieder als Änderungsauftrag erkannt und liefert eine Modell-Empfehlung.",
   "mandatory": false,
-  "publishedAtUtc": "2026-12-12T08:14:53.7897930+00:00",
+  "publishedAtUtc": "2026-12-23T08:07:58.9570795+00:00",
   "publisherThumbprint": ""
 }
